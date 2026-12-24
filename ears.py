@@ -15,7 +15,7 @@ def listen():
     input("Listening... press Enter when you finish")
     sd.stop()
     length = int((time.time() - begin) * 16000)
-    sf.write("patient.wav", sound[:length], 16000)    # keep only what you said
+    sf.write("patient.wav", sound[:length], 16000)
 
     with open("patient.wav", "rb") as file:
         answer = sarvam.speech_to_text.transcribe(

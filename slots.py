@@ -28,10 +28,6 @@ def book(date: str, time: str, name: str, phone: str) -> str:
         save(date, time, name, phone)
         return time + " on " + date + " is booked for " + name
     return "Sorry, " + time + " on " + date + " is not available"
-
-#print(book("2027-01-04", "10:00", "Meena", "9988776655"))
-#print(book("2027-01-05", "10:00", "Ravi", "9123456780"))
-#print(book("2027-01-04", "10:00", "Asha", "9876543210"))
 def cancel(date: str, time: str, phone: str) -> str:
     """Cancels a booking. Date looks like 2027-01-04, time looks like 10:00."""
     count = remove(date, time, phone)

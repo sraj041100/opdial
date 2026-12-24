@@ -8,7 +8,7 @@ from slots import free_slots, start, end
 from slots import free_slots, start, end, book, cancel
 from voice import speak
 from ears import listen
-from database import booked_times                              # NEW
+from database import booked_times
 
 load_dotenv()
 client = genai.Client()
@@ -42,16 +42,16 @@ Read the phone number back digit by digit and ask if it is correct.
 If it does not have 10 digits, ask for it again.
 """
 
-config = types.GenerateContentConfig(system_instruction=rules,tools=[check_slots,book,cancel])   # NEW
+config = types.GenerateContentConfig(system_instruction=rules,tools=[check_slots,book,cancel])
 
-chat = client.chats.create(model="gemini-3.5-flash-lite", config=config)   # CHANGED
+chat = client.chats.create(model="gemini-3.5-flash-lite", config=config)
 
 while True:
     try:
-        message = listen()              # get the patient's words
+        message = listen()
         print("You:", message)
         if not message:
-            continue                  # heard nothing, so try again
+            continue
         reply = chat.send_message(message)
         print("AI:", reply.text)
         speak(reply.text)

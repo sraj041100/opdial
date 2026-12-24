@@ -20,5 +20,3 @@ def speak(text):
     winsound.PlaySound("reply.wav", winsound.SND_FILENAME)
 
 speak("Namaste! Clinic mein aapka swagat hai.")
-speak("नमस्ते! क्लिनिक में आपका स्वागत है।")
-speak("Aapki booking 11:30 baje ho gayi hai.")
