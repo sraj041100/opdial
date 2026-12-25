@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="Architecture: ears, brain, booking rules, MongoDB and mouth">
+<title>Architecture: ears, brain, booking rules, MongoDB and mouth</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E0A24"/><stop offset="1" stop-color="#21134F"/></linearGradient>
+<linearGradient id="hot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366F1"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+</defs>
+<style>
+.flow{stroke-dasharray:9 7;animation:flow 1.1s linear infinite}
+.bar{transform-box:fill-box;transform-origin:center;animation:bar 1.3s ease-in-out infinite alternate}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 3s ease-out infinite}
+@keyframes flow{to{stroke-dashoffset:-16}}
+@keyframes bar{from{transform:scaleY(.45)}to{transform:scaleY(1)}}
+@keyframes ring{from{transform:scale(.75);opacity:.7}to{transform:scale(1.35);opacity:0}}
+@media (prefers-reduced-motion:reduce){.flow,.bar,.ring{animation:none}}
+</style>
+<rect width="1200" height="560" rx="24" fill="url(#bg)"/>
+<text x="50" y="62" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="28" fill="#F6F3FF" font-weight="700" text-anchor="start" >How one turn of the conversation works</text>
+<rect x="50" y="105" width="135" height="190" rx="18" fill="#1B1440" stroke="#4A3C94" stroke-width="1.5" />
+<g transform="translate(117.5 145) scale(1)" fill="none" stroke="#B79CFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-8" y="-21" width="16" height="27" rx="8"/><path d="M-15-3a15 15 0 0 0 30 0M0 12v9M-9 21h18"/></g>
+<text x="117.5" y="200" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="22" fill="#F6F3FF" font-weight="700" text-anchor="middle" >Patient</text>
+<text x="117.5" y="225" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#C2B9E8" font-weight="400" text-anchor="middle" >speaks</text>
+<rect x="245" y="105" width="190" height="190" rx="18" fill="#1B1440" stroke="#4A3C94" stroke-width="1.5" />
+<g transform="translate(340.0 145) scale(1)" fill="none" stroke="#B79CFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 -4a13 13 0 1 1 25 4c-2 6-8 7-8 14a7 7 0 0 1-13 3M-5 -4a6 6 0 1 1 11 3c-2 3-5 3-5 7"/></g>
+<text x="340.0" y="200" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="22" fill="#F6F3FF" font-weight="700" text-anchor="middle" >Ears</text>
+<text x="340.0" y="225" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#C2B9E8" font-weight="400" text-anchor="middle" >speech to text</text>
+<text x="340.0" y="255" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#5EEAD4" font-weight="600" text-anchor="middle" >ears.py</text>
+<text x="340.0" y="278" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#C2B9E8" font-weight="400" text-anchor="middle" >Sarvam Saaras</text>
+<rect x="495" y="105" width="230" height="190" rx="18" fill="#2A1C66" stroke="#B79CFF" stroke-width="2.5" />
+<g transform="translate(610.0 145) scale(1)" fill="none" stroke="#F6F3FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-18v36M0-18c-5-5-14-1-13 6-7 2-7 11-1 14-3 8 5 16 14 12M0-18c5-5 14-1 13 6 7 2 7 11 1 14 3 8-5 16-14 12M-7-5h-4M7-5h4M-8 7h4M8 7h-4"/></g>
+<text x="610.0" y="200" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="22" fill="#F6F3FF" font-weight="700" text-anchor="middle" >Brain</text>
+<text x="610.0" y="225" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#C2B9E8" font-weight="400" text-anchor="middle" >understands, picks a tool</text>
+<text x="610.0" y="255" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#5EEAD4" font-weight="600" text-anchor="middle" >agent.py</text>
+<text x="610.0" y="278" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#C2B9E8" font-weight="400" text-anchor="middle" >Google Gemini</text>
+<rect x="785" y="105" width="190" height="190" rx="18" fill="#1B1440" stroke="#4A3C94" stroke-width="1.5" />
+<g transform="translate(880.0 145) scale(1)" fill="none" stroke="#B79CFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-19-7h8l12-10v34l-12-10h-8zM8-8a11 11 0 0 1 0 16M14-15a21 21 0 0 1 0 30"/></g>
+<text x="880.0" y="200" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="22" fill="#F6F3FF" font-weight="700" text-anchor="middle" >Mouth</text>
+<text x="880.0" y="225" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#C2B9E8" font-weight="400" text-anchor="middle" >text to speech</text>
+<text x="880.0" y="255" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#5EEAD4" font-weight="600" text-anchor="middle" >voice.py</text>
+<text x="880.0" y="278" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#C2B9E8" font-weight="400" text-anchor="middle" >Sarvam Bulbul</text>
+<rect x="1035" y="105" width="115" height="190" rx="18" fill="#1B1440" stroke="#4A3C94" stroke-width="1.5" />
+<g transform="translate(1092.5 145) scale(1)" fill="none" stroke="#B79CFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-17-19h9l5 12-6 5c3 7 8 12 15 15l5-6 12 5v9c0 3-2 5-5 5C-4 25-23 5-23-13c0-3 3-6 6-6z" transform="translate(2 -3)"/></g>
+<text x="1092.5" y="200" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="22" fill="#F6F3FF" font-weight="700" text-anchor="middle" >Patient</text>
+<text x="1092.5" y="225" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#C2B9E8" font-weight="400" text-anchor="middle" >hears it</text>
+<line class="flow" x1="191" y1="200" x2="230.0" y2="200.0" stroke="#8B5CF6" stroke-width="3"/><polygon points="239.0,200.0 228.5,194.2 228.5,205.8" fill="#8B5CF6"/>
+<line class="flow" x1="441" y1="200" x2="480.0" y2="200.0" stroke="#8B5CF6" stroke-width="3"/><polygon points="489.0,200.0 478.5,194.2 478.5,205.8" fill="#8B5CF6"/>
+<line class="flow" x1="731" y1="200" x2="770.0" y2="200.0" stroke="#8B5CF6" stroke-width="3"/><polygon points="779.0,200.0 768.5,194.2 768.5,205.8" fill="#8B5CF6"/>
+<line class="flow" x1="981" y1="200" x2="1020.0" y2="200.0" stroke="#8B5CF6" stroke-width="3"/><polygon points="1029.0,200.0 1018.5,194.2 1018.5,205.8" fill="#8B5CF6"/>
+<rect x="445" y="385" width="330" height="130" rx="18" fill="#1B1440" stroke="#4A3C94" stroke-width="1.5" />
+<g transform="translate(490 450) scale(1.0)" fill="none" stroke="#B79CFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-18" y="-15" width="36" height="33" rx="5"/><path d="M-18-5h36M-9-21v10M9-21v10M-7 7l5 5 9-10"/></g>
+<text x="530" y="430" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="21" fill="#F6F3FF" font-weight="700" text-anchor="start" >Booking rules</text>
+<text x="530" y="458" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#5EEAD4" font-weight="600" text-anchor="start" >slots.py</text>
+<text x="530" y="484" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#C2B9E8" font-weight="400" text-anchor="start" >Python decides, not the AI</text>
+<rect x="890" y="385" width="260" height="130" rx="18" fill="#1B1440" stroke="#4A3C94" stroke-width="1.5" />
+<g transform="translate(935 450) scale(1.0)" fill="none" stroke="#B79CFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="0" cy="-14" rx="16" ry="6"/><path d="M-16-14v28c0 8 32 8 32 0v-28M-16 0c0 8 32 8 32 0"/></g>
+<text x="972" y="430" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="21" fill="#F6F3FF" font-weight="700" text-anchor="start" >MongoDB</text>
+<text x="972" y="458" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#5EEAD4" font-weight="600" text-anchor="start" >database.py</text>
+<text x="972" y="484" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#C2B9E8" font-weight="400" text-anchor="start" >remembers bookings</text>
+<line class="flow" x1="585" y1="303" x2="585.0" y2="370.0" stroke="#8B5CF6" stroke-width="3"/><polygon points="585.0,379.0 590.8,368.5 579.2,368.5" fill="#8B5CF6"/>
+<line class="flow" x1="635" y1="379" x2="635.0" y2="312.0" stroke="#5EEAD4" stroke-width="3"/><polygon points="635.0,303.0 629.2,313.5 640.8,313.5" fill="#5EEAD4"/>
+<line class="flow" x1="781" y1="432" x2="875.0" y2="432.0" stroke="#8B5CF6" stroke-width="3"/><polygon points="884.0,432.0 873.5,426.2 873.5,437.8" fill="#8B5CF6"/>
+<line class="flow" x1="884" y1="470" x2="790.0" y2="470.0" stroke="#5EEAD4" stroke-width="3"/><polygon points="781.0,470.0 791.5,475.8 791.5,464.2" fill="#5EEAD4"/>
+<text x="570" y="347" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#B79CFF" font-weight="600" text-anchor="end" >tool call</text>
+<text x="650" y="347" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#5EEAD4" font-weight="600" text-anchor="start" >real answer</text>
+</svg>
