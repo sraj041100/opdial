@@ -91,6 +91,8 @@ opdial/
 ├── ears.py        # Records the microphone and returns text
 ├── voice.py       # Turns the reply into speech and plays it
 ├── assets/        # README graphics
+├── requirements.txt
+├── .env.example   # Shows which keys are needed
 └── README.md
 ```
 
@@ -117,10 +119,10 @@ cd opdial
 **2. Install the packages**
 
 ```powershell
-py -m pip install google-genai python-dotenv pymongo sarvamai sounddevice soundfile numpy
+py -m pip install -r requirements.txt
 ```
 
-**3. Add your keys.** Create a file named `.env` in the project folder:
+**3. Add your keys.** Copy `.env.example`, name the copy `.env`, and fill in your keys:
 
 ```env
 GEMINI_API_KEY=your_gemini_key
