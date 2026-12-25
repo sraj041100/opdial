@@ -1,11 +1,13 @@
 import os
 import winsound
+
 from dotenv import load_dotenv
 from sarvamai import SarvamAI
 from sarvamai.play import save
 
 load_dotenv()
 sarvam = SarvamAI(api_subscription_key=os.environ["SARVAM_API_KEY"])
+
 
 def speak(text):
     audio = sarvam.text_to_speech.convert(
@@ -18,5 +20,3 @@ def speak(text):
     )
     save(audio, "reply.wav")
     winsound.PlaySound("reply.wav", winsound.SND_FILENAME)
-
-speak("Namaste! Clinic mein aapka swagat hai.")
